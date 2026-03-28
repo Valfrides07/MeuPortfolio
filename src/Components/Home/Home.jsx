@@ -148,24 +148,28 @@ function Home() {
 
          {/* Projeto Hover */}
           <div className={styles.Projeto_Hover}>
-            <img src="#" className={styles.ImgHover} />
-            <h2 className={styles.Name_Hover}>Hover</h2>
+            <a className={styles.LinkCard} href="https://github.com/Valfrides07/Hover">
+            <img src="/Image_Projetos/print-Hover.png" className={styles.ImgHover}/>
+            <h2 className={styles.Name_Hover}>Hover: Integração com a API RAWG</h2>
+           </a>
           </div>
 
           {/* Projeto Gerador de Senha */}
-          <div className={styles.Projeto_Hover}>
-            <img src="#" className={styles.ImgHover} />
-            <h2 className={styles.Name_Hover}>Hover</h2>
+          <div className={styles.Projeto_Gen}>
+          <a className={styles.LinkCard} href="https://github.com/Valfrides07/Gerador-de-Senha">
+            <img src="/Image_Projetos/print-Gen.png" className={styles.ImgGen} />
+            <h2 className={styles.Name_Gen}>Gen: Gerador de senhas</h2>
+            </a>
           </div>
 
-          {/* Projeto Hover */}
+          {/* Projeto 3 */}
           <div className={styles.Projeto_Hover}>
             <img src="#" className={styles.ImgHover} />
             <h2 className={styles.Name_Hover}>Hover</h2>
           </div>
 
           
-          {/* Projeto Hover */}
+          {/* Projeto 4 */}
           <div className={styles.Projeto_Hover}>
             <img src="#" className={styles.ImgHover} />
             <h2 className={styles.Name_Hover}>Hover</h2>
