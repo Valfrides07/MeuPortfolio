@@ -1,0 +1,82 @@
+/* Barra do menu */
+.NavHeader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  height: 4rem;
+  justify-content: space-between;
+  align-items: center;
+  background-color: black;
+  border-bottom: 1px solid #d1d1d14d;
+  z-index: 1000;
+  scroll-margin-top: 80px;
+}
+
+/* Logo */
+.Img_Header {
+  align-items: center;
+  justify-content: center;
+  height: 110px;
+  width: 120px;
+  padding-left: 2rem;
+  cursor: none;
+}
+
+/* Meu nome ao lado do logo */
+.h2_MeuNome {
+  font-family: var(--font-family-Principal);
+  font-size: 20px;
+  position: absolute;
+  justify-content: center;
+  text-align: center;
+  color: var(--font-color-opaca);
+  text-align: left;
+  padding-left: 8rem;
+  text-decoration: none;
+  transition: all 0.5s ease-in-out;
+}
+
+.h2_MeuNome:hover {
+  color: white;
+}
+
+/* Botoes da esquerda */
+.DivBotao {
+  padding-right: 2rem;
+}
+
+/* Botao contato */
+.BtnContato {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin: 1rem;
+  border-radius: 6px;
+  background-color: #053259;
+  cursor: pointer;
+  border-color: #169ef200;
+  transition: all 0.3s ease-in-out;
+}
+
+.BtnContato:hover {
+  background-color: #169ef28a;
+  
+  /* Adiciona somnbra de fundo */
+  box-shadow: 0 0 50px rgba(22, 158, 242, 0.6);
+}
+
+.LinkContato {
+  text-decoration: none;
+  font-family: var(--font-family-Principal);
+  color: aliceblue;
+  font-weight: bold;
+  font-size: 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}

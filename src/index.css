@@ -1,0 +1,17 @@
+html {
+  margin: 0;
+  padding: 0;
+
+  scroll-behavior: smooth;
+}
+
+:root {
+  /* cor font */
+  --font-color-opaca: rgba(240, 248, 255, 0.5);
+
+  /* color font hover */
+  --font-color-Hover: rgb(207, 227, 245);
+
+  /* font family */
+  --font-family-Principal: "Roboto", sans-serif;
+}

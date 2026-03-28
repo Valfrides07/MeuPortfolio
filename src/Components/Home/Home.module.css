@@ -1,0 +1,445 @@
+.MainHome {
+  box-sizing: border-box;
+  margin: 0 auto;
+  background-image: url("/Images_Background/Image_Background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Section Principal */
+.SectionHome {
+  padding-left: 5rem;
+  padding-right: 5rem;
+  width: 100%;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  box-sizing: border-box;
+}
+
+/* Card Home */
+.CodeCard {
+  background: #141414d8;
+  border-radius: 16px;
+  padding: 40px;
+  width: 500px;
+  color: white;
+  font-family: monospace;
+  box-shadow: 0 0 30px rgb(0, 0, 0);
+  cursor: pointer;
+  transition: all 0.5s ease-in-out;
+}
+
+.CodeCard:hover {
+  box-shadow: 0 0 70px rgba(22, 158, 242, 0.6);
+}
+
+.CodeHeader {
+  padding-right: 5rem;
+  display: flex;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.CodeContent {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* DIV do conteudo lado esquerdo do topo */
+.DivConteudo {
+  text-align: left;
+  display: flex;
+  z-index: 2;
+  color: white;
+}
+
+.H1Titulo {
+  padding-top: 10rem;
+  text-align: left;
+  line-height: 60px;
+  max-width: 850px;
+  font-family: var(--font-family-Principal);
+  font-size: 40px;
+}
+
+.ParagafroSubtitulo {
+  text-align: left;
+  line-height: 30px;
+  max-width: 700px;
+  font-family: var(--font-family-Principal);
+  color: var(--font-color-opaca);
+  font-size: 17px;
+}
+
+/* Span das stacks */
+.SpanStacks {
+  cursor: pointer;
+  color: #169ef28a;
+  transition: all 0.3s ease-in-out;
+}
+
+.SpanStacks:hover {
+  color: #169ef2;
+  text-shadow: 0 0 10px rgba(22, 158, 242, 0.8);
+}
+/* botao scrollar para os projetos */
+.BtnProjetos {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background-color: #053259;
+  cursor: pointer;
+  border-color: #169ef200;
+  transition: all 0.3s ease-in-out;
+}
+
+/* botao do Github*/
+.BtnGithub {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 16px;
+  margin: 1rem;
+  border-radius: 6px;
+  background-color: #053259;
+  cursor: pointer;
+  border-color: #169ef200;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover Botao Github e Projetos */
+.BtnGithub:hover,
+.BtnProjetos:hover {
+  background-color: #169ef28a;
+
+  /* Adiciona somnbra de fundo */
+
+  box-shadow: 0 0 50px rgba(22, 158, 242, 0.6);
+}
+
+/* Icond da GitHub e Projetos */
+.IconGithub,
+.IconSeta {
+  height: 25px;
+  width: 30px;
+}
+
+/* link dentro do botao */
+.LinkProjetos {
+  text-decoration: none;
+  font-family: var(--font-family-Principal);
+  color: white;
+  font-weight: bold;
+  font-size: 15px;
+
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+/* -----------------Section das Stacks-----------------*/
+.SectionStacks {
+  padding-left: 5rem;
+  padding-right: 5rem;
+  box-sizing: border-box;
+  width: 90%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-radius: 15px;
+  background-color: #053259a8;
+}
+
+/* Section das Stacks */
+.DivStacks {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding-bottom: 10rem;
+}
+
+.ContainerCards {
+  margin-top: 2rem;
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.h1_Stack {
+  color: white;
+  font-family: var(--font-family-Principal);
+  padding-top: 2.5rem;
+  text-align: left;
+}
+
+/* Cards das staks */
+
+/* ---------Javascript */
+.h2_Javascript {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardJS {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardJS:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconJS {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------React */
+.h2_React {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardReact {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardReact:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconReact {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------TS */
+.h2_TS {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardTS {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardTS:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconTS {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------HTML */
+.h2_HTML {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardHTML {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardHTML:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconHTML {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------CSS */
+.h2_CSS {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardCSS {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardCSS:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconCSS {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------Python */
+.h2_Python {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardPY {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardPY:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconPY {
+  height: 30px;
+  width: 30px;
+}
+
+/* ---------SQL */
+.h2_SQL {
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
+
+.CardSQL {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 12px 35px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.CardSQL:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.IconSQL {
+  height: 30px;
+  width: 30px;
+}
+
+/* --------- Section-Projetos--------- */
+.SectionProjetos {
+  display: flex;
+  flex-direction: column; 
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+  padding-left: 5rem;
+  padding-right: 5rem;
+}
+
+.H1_Projetos {
+  color: white;
+  font-family: var(--font-family-Principal);
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+  text-align: left;
+}
+
+/* Cards de projetos */
+.DivProjetos {
+  display: flex;
+  gap: 2rem; 
+  flex-wrap: wrap; 
+  justify-content: flex-start;
+  padding-left: 2rem;
+}
+
+/* Projeto Hover  */
+.Projeto_Hover {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 10px;
+  padding: 160px 160px;
+  width: fit-content;
+  transition: all 0.3s ease;
+}
+
+.Projeto_Hover:hover {
+  transform: translateY(-4px);
+  border-color: rgba(22, 158, 242, 0.5);
+  box-shadow: 0 0 19px rgba(22, 158, 242, 0.2);
+}
+
+.Name_Hover{
+  color: white;
+  font-size: 17px;
+  font-family: var(--font-family-Principal);
+}
